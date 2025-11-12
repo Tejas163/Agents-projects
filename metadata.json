@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Use Case Platform",
+  "description": "A web application that takes user-defined ML/DL/GenAI use cases, analyzes them via NLP, categorizes the problem, simulates EDA, training, and prediction, and provides visualizations and downloadable reports.",
+  "requestFramePermissions": []
+}
